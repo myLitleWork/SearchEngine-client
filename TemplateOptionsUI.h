@@ -41,7 +41,7 @@ inline TemplateOptionsUI BuildTemplateOptionsUI(TComponent* owner, TGroupBox* gr
     controls.newest->Font->Height = -MulDiv(12,ppi,96);
     controls.newest->Caption = L"Сначала новые по дате";
     controls.newest->SetBounds(MulDiv(164,ppi,96),MulDiv(87,ppi,96),MulDiv(204,ppi,96),MulDiv(21,ppi,96));
-    group->Hint = L"Период по датам карточек AutoPad. Лимит действует на каждый сервер; фильтры колонок — на полученную выборку.";
+    group->Hint = L"Период по датам записей в журналах (базах) AutoPad. Лимит действует на каждый сервер; фильтры колонок — на полученную выборку.";
     group->ShowHint = true;
     return controls;
 }

@@ -41,7 +41,7 @@ inline String describe(const String& group, const String& name, const Request& v
     text += path;
     text += saved ? L"\r\n\r\nСохранённые параметры:" : L"\r\n\r\nПараметры шаблона:";
     if (value.sql) {
-        text += L"\r\n• Где искать: в карточках AutoPad.";
+        text += L"\r\n• Где искать: в журналах (базах) AutoPad.";
         text += L"\r\n• Какие документы: " + String(value.type == 0 ? L"входящие." : L"исходящие.");
         if (value.field == "SQL") {
             if (Trim(Utf8ToVcl(value.search_text)) == L"1=1" || value.search_text.empty())

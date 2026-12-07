@@ -256,7 +256,7 @@ void __fastcall TfrAttachments::dbgAttachmentsColumns2CellButtons0Click(TObject 
 	if (payloadIndex < 1 ||
 		payloadIndex > static_cast<int>(prilTokens.size()) ||
 		prilTokens[payloadIndex - 1] != fileName) {
-		ShowMessage(L"Имя приложения не совпадает с карточкой телеграммы");
+		ShowMessage(L"Имя приложения не совпадает с записью телеграммы в журнале (базе)");
 		return;
 	}
 
