@@ -139,6 +139,7 @@ $commitHelper = Find-RequiredReleaseHelper -Name 'Commit-VclReleaseVersion.ps1'
 $null = & $commitHelper -ProjectRoot $projectRoot -ProductName 'SearchClient'
 
 Write-Host 'Release complete'
+return $packageResult
 }
 finally {
     if ($null -ne $releaseLock -and $releaseLock.Acquired) {
